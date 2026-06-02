@@ -1,0 +1,6 @@
+{
+  "name": "MindBloom",
+  "description": "Unlock your inner calm with mood tracking, daily journaling, AI-powered emotional support, wellness analytics, and cognitive training games.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

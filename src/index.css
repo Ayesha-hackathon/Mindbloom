@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Lora:ital,wght@0,400..700;1,400..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Instrument+Serif:ital,wght@0,400;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Lora", "EB Garamond", "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  
+  --color-editorial-cream: #FDFCF9;
+  --color-editorial-beige: #F5F2ED;
+  --color-editorial-border: #E5E2D9;
+  --color-editorial-sage: #5F7C5D;
+  --color-editorial-sage-light: #88B084;
+  --color-editorial-sage-pale: #D9E2D8;
+  --color-editorial-charcoal: #2D3A2C;
+}
+
+body {
+  background-color: var(--color-editorial-cream);
+  color: var(--color-editorial-charcoal);
+  font-family: var(--font-sans);
+}
+
+/* Elegant scrollbar for a seamless journal look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-editorial-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-editorial-border);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-editorial-sage-light);
+}

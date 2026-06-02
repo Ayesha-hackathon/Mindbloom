@@ -1,0 +1,200 @@
+{
+  "users": [
+    {
+      "id": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "email": "patnaik.ayesha9@gmail.com",
+      "passwordHash": "6083ac421f68941161138ebe47e1d85febe29dc78a4056309b0331850d53c4b0f3db2aa71685b080e94d36cc4bd961b0dc004a76768b3ac37177adc22a7c9b4b",
+      "salt": "60d56fe4d02179229a924e2016ab8818",
+      "isAdmin": true,
+      "isVerified": true,
+      "verificationCode": "448700",
+      "createdAt": "2026-06-02T04:30:33.250Z"
+    }
+  ],
+  "sessions": {
+    "8e1532576bce0dd205b978cba1aa8be0fbc5dde53f48f490a50ebaba9f256661": "6f619683-975b-4dcf-9e10-6ab29a049501"
+  },
+  "moodLogs": [
+    {
+      "id": "997c6e8d-4ec8-43b2-bdc4-7950a4506866",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "score": 3,
+      "category": "Stressed",
+      "activities": [
+        "Study"
+      ],
+      "notes": "i am sad",
+      "createdAt": "2026-06-02T04:32:02.798Z"
+    }
+  ],
+  "journalEntries": [
+    {
+      "id": "260108c6-74ea-4b7a-ac5b-52abf69c4938",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "title": "Reflection journal - 6/2/2026",
+      "content": "i am very stressed.\n",
+      "moodCategory": "Stressed",
+      "tags": [],
+      "createdAt": "2026-06-02T04:40:55.489Z",
+      "aiSummary": "Log logged successfully. AI summary is currently refreshing.",
+      "aiSentiment": "Neutral",
+      "aiReflection": "Think about what brought you calmness or joy today."
+    }
+  ],
+  "chatHistory": [
+    {
+      "id": "c272d5ac-71e6-49a2-9b04-911fb0dfde0c",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "user",
+      "content": "hi",
+      "createdAt": "2026-06-02T04:33:00.974Z"
+    },
+    {
+      "id": "3c9d128f-94f9-4967-a93f-83df02d9c044",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "model",
+      "content": "Hey, how is it going? I am Bloom, your wellness companion. I'm so glad you have stepped into this safe refuge today. How are you feeling?",
+      "createdAt": "2026-06-02T04:33:02.054Z",
+      "isCrisis": false
+    },
+    {
+      "id": "7e1b13a4-7a26-4add-ba8f-c10e1200f2db",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "user",
+      "content": "i am sad today",
+      "createdAt": "2026-06-02T04:33:11.964Z"
+    },
+    {
+      "id": "b8efd59d-ba01-41f3-940a-f5afaed7ef47",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "model",
+      "content": "I am so sorry to hear that you are feeling sad today. 🌸 It is completely understandable to feel down sometimes, and you don't have to navigate it alone. I am here to walk right with you. What has been making your heart feel heavy?",
+      "createdAt": "2026-06-02T04:33:13.993Z",
+      "isCrisis": false
+    },
+    {
+      "id": "fcca887e-6ea8-406c-b603-1ab0bb75473a",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "user",
+      "content": "hi",
+      "createdAt": "2026-06-02T04:38:47.308Z"
+    },
+    {
+      "id": "9e808bf4-49dd-46e9-b3d9-fe7256bf8c02",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "model",
+      "content": "Hello there. I am so glad you reached out again, and I want to truly apologize for my glitchy responses earlier. I am fully here with you now, and I am ready to listen.\n\nYou mentioned a moment ago that you are feeling sad today. I want you to know that it is completely okay to feel this way, and you do not have to carry this heaviness all by yourself. Your feelings are valid, and I am here to walk beside you.\n\nWhenever you are ready, we can take a slow, gentle breath together to help soothe your mind. I am right here. What is on your heart today?",
+      "createdAt": "2026-06-02T04:38:53.482Z",
+      "isCrisis": false
+    },
+    {
+      "id": "56c46e58-c3ae-4451-9416-d2b9561a02be",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "user",
+      "content": "hey i am very sad today",
+      "createdAt": "2026-06-02T04:39:07.529Z"
+    },
+    {
+      "id": "ef5ff57c-49d4-498c-b79d-779074114734",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "model",
+      "content": "I hear you, and I am so sorry you have been feeling so sad today. Please be extremely gentle with yourself right now. You do not have to conquer everything all at once. What would help you feel most supported in this moment?",
+      "createdAt": "2026-06-02T04:39:19.029Z",
+      "isCrisis": false
+    },
+    {
+      "id": "b477504e-162f-4bde-a1e0-d5c05c583fe2",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "user",
+      "content": "hi",
+      "createdAt": "2026-06-02T04:47:16.003Z"
+    },
+    {
+      "id": "8552dc5c-358c-4347-8adb-2d9934e8a7d6",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "model",
+      "content": "Hello there. I am so glad you reached out again, and I want to truly apologize for my glitchy response just a moment ago. I am fully here with you now. \n\nI hear that you are feeling very sad today, and I want to remind you that your feelings are completely valid. You do not have to carry this heaviness all by yourself. It is okay to take things one moment at a time, and I am here to walk beside you.\n\nIf it feels okay, let's take a slow, gentle breath together to help soothe your mind. Inhale deeply... and let it out slowly. I am right here, ready to listen whenever you are ready to share. What is on your heart today?",
+      "createdAt": "2026-06-02T04:47:27.569Z",
+      "isCrisis": false
+    },
+    {
+      "id": "7087e9ea-fb5f-42dd-8b21-92c839c4eb63",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "user",
+      "content": "i am sad today",
+      "createdAt": "2026-06-02T04:47:54.747Z"
+    },
+    {
+      "id": "f11142f2-9610-4833-aa4f-6c9ae2146060",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "role": "model",
+      "content": "🌸 **Bloom (Companion Offline Mode)**:\n\nIt sounds like you're carrying a heavy emotional weight right now. Please be extremely gentle with yourself today. It is okay to feel sad or alone—honoring your tears is part of healing.\n\n🌸 **A Soft Remembrance**:\nYou do not have to conquer everything today. Just breathing, being present, and acknowledging your feelings is a massive victory. \n\nAre there specific situations or memories making your heart feel heavy? I'm here to listen, and your thoughts are completely secure here.\n\n*(Note: Your cloud AI models are taking a small resting pause. Bloom offline supports you seamlessly!)*",
+      "createdAt": "2026-06-02T04:48:00.089Z",
+      "isCrisis": false
+    }
+  ],
+  "gameScores": [],
+  "notifications": [
+    {
+      "id": "7fac091f-83f3-48ef-af98-06e3c8e52fa9",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "title": "Welcome to MindBloom 🌸",
+      "message": "Your verification code is 448700. Please verify your account to unlock the full platform features.",
+      "read": false,
+      "type": "reminder",
+      "createdAt": "2026-06-02T04:30:33.250Z"
+    },
+    {
+      "id": "9d6a6ae4-3b86-49b5-9019-4ddb8efcf12d",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "title": "Wellness Tip",
+      "message": "Mindfulness Tip: Close your eyes and focus on five full deep breaths to ground your nervous system.",
+      "read": false,
+      "type": "tip",
+      "createdAt": "2026-06-02T04:30:33.250Z"
+    }
+  ],
+  "userSettings": [
+    {
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "theme": "light",
+      "reminderTime": "20:00",
+      "dailyStreak": 1,
+      "lastActive": "2026-06-02T04:30:33.250Z"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "aa048d82-a043-4520-8e09-383d3a1d46c7",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "name": "First Forest Sprout 🌿",
+      "description": "Successfully verified your email verification and took the first step in MindBloom.",
+      "icon": "Sprout",
+      "unlockedAt": "2026-06-02T04:30:51.527Z"
+    },
+    {
+      "id": "08c891bc-1d49-472d-8de8-98bac97dd058",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "name": "Emotional Self-Awareness 🌈",
+      "description": "Completed your very first mood log on MindBloom.",
+      "icon": "Compass",
+      "unlockedAt": "2026-06-02T04:32:02.798Z"
+    },
+    {
+      "id": "cb38751c-53b9-49a9-a57f-1f731edb627e",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "name": "Expressive Mind ✍️",
+      "description": "Wrote your very first MindBloom healing journal entry.",
+      "icon": "BookOpen",
+      "unlockedAt": "2026-06-02T04:40:55.489Z"
+    },
+    {
+      "id": "39326054-9df5-4451-a96c-a85c2fd50d49",
+      "userId": "6f619683-975b-4dcf-9e10-6ab29a049501",
+      "name": "Opened Up 💖",
+      "description": "Successfully reached out to Bloom AI companion for emotional support 5 times.",
+      "icon": "MessageCircle",
+      "unlockedAt": "2026-06-02T04:47:27.569Z"
+    }
+  ]
+}
